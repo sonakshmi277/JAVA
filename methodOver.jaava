@@ -1,0 +1,11 @@
+class A{
+    void meth1(int n,int m){
+        System.out
+    }
+    void meth2(int n,float m){
+
+    }
+    void meth3(float m,int n){
+
+    }
+}
